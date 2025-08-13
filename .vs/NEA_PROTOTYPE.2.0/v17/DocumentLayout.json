@@ -1,0 +1,162 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\theco\\source\\repos\\simon\\NEA_PROTOTYPE.2.0\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E0742DFF-223C-4E87-9B31-102AA30E3915}|NEA_PROTOTYPE.2.0.csproj|c:\\users\\theco\\source\\repos\\simon\\nea_prototype.2.0\\signupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0742DFF-223C-4E87-9B31-102AA30E3915}|NEA_PROTOTYPE.2.0.csproj|solutionrelative:signupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0742DFF-223C-4E87-9B31-102AA30E3915}|NEA_PROTOTYPE.2.0.csproj|C:\\Users\\theco\\source\\repos\\simon\\NEA_PROTOTYPE.2.0\\signupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E0742DFF-223C-4E87-9B31-102AA30E3915}|NEA_PROTOTYPE.2.0.csproj|solutionrelative:signupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0742DFF-223C-4E87-9B31-102AA30E3915}|NEA_PROTOTYPE.2.0.csproj|C:\\Users\\theco\\source\\repos\\simon\\NEA_PROTOTYPE.2.0\\mainmenuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0742DFF-223C-4E87-9B31-102AA30E3915}|NEA_PROTOTYPE.2.0.csproj|solutionrelative:mainmenuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0742DFF-223C-4E87-9B31-102AA30E3915}|NEA_PROTOTYPE.2.0.csproj|C:\\Users\\theco\\source\\repos\\simon\\NEA_PROTOTYPE.2.0\\accountform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E0742DFF-223C-4E87-9B31-102AA30E3915}|NEA_PROTOTYPE.2.0.csproj|solutionrelative:accountform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0742DFF-223C-4E87-9B31-102AA30E3915}|NEA_PROTOTYPE.2.0.csproj|C:\\Users\\theco\\source\\repos\\simon\\NEA_PROTOTYPE.2.0\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0742DFF-223C-4E87-9B31-102AA30E3915}|NEA_PROTOTYPE.2.0.csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0742DFF-223C-4E87-9B31-102AA30E3915}|NEA_PROTOTYPE.2.0.csproj|C:\\Users\\theco\\source\\repos\\simon\\NEA_PROTOTYPE.2.0\\mainmenuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E0742DFF-223C-4E87-9B31-102AA30E3915}|NEA_PROTOTYPE.2.0.csproj|solutionrelative:mainmenuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0742DFF-223C-4E87-9B31-102AA30E3915}|NEA_PROTOTYPE.2.0.csproj|C:\\Users\\theco\\source\\repos\\simon\\NEA_PROTOTYPE.2.0\\accountform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0742DFF-223C-4E87-9B31-102AA30E3915}|NEA_PROTOTYPE.2.0.csproj|solutionrelative:accountform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0742DFF-223C-4E87-9B31-102AA30E3915}|NEA_PROTOTYPE.2.0.csproj|C:\\Users\\theco\\source\\repos\\simon\\NEA_PROTOTYPE.2.0\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E0742DFF-223C-4E87-9B31-102AA30E3915}|NEA_PROTOTYPE.2.0.csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0742DFF-223C-4E87-9B31-102AA30E3915}|NEA_PROTOTYPE.2.0.csproj|C:\\Users\\theco\\source\\repos\\simon\\NEA_PROTOTYPE.2.0\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0742DFF-223C-4E87-9B31-102AA30E3915}|NEA_PROTOTYPE.2.0.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AccountForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\theco\\source\\repos\\simon\\NEA_PROTOTYPE.2.0\\AccountForm.cs",
+              "RelativeDocumentMoniker": "AccountForm.cs",
+              "ToolTip": "C:\\Users\\theco\\OneDrive\\Pictures\\Simon\\NEA_PROTOTYPE.2.0\\AccountForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\OneDrive\\Pictures\\Simon\\NEA_PROTOTYPE.2.0\\AccountForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T19:30:08.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SignUpForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\theco\\source\\repos\\simon\\NEA_PROTOTYPE.2.0\\SignUpForm.cs",
+              "RelativeDocumentMoniker": "SignUpForm.cs",
+              "ToolTip": "C:\\Users\\theco\\source\\repos\\simon\\NEA_PROTOTYPE.2.0\\SignUpForm.cs [Design]",
+              "RelativeToolTip": "SignUpForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T20:33:30.868Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SignUpForm.cs",
+              "DocumentMoniker": "C:\\Users\\theco\\source\\repos\\simon\\NEA_PROTOTYPE.2.0\\SignUpForm.cs",
+              "RelativeDocumentMoniker": "SignUpForm.cs",
+              "ToolTip": "C:\\Users\\theco\\source\\repos\\simon\\NEA_PROTOTYPE.2.0\\SignUpForm.cs",
+              "RelativeToolTip": "SignUpForm.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAABBAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T19:13:23.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AccountForm.cs",
+              "DocumentMoniker": "C:\\Users\\theco\\source\\repos\\simon\\NEA_PROTOTYPE.2.0\\AccountForm.cs",
+              "RelativeDocumentMoniker": "AccountForm.cs",
+              "ToolTip": "C:\\Users\\theco\\source\\repos\\simon\\NEA_PROTOTYPE.2.0\\AccountForm.cs",
+              "RelativeToolTip": "AccountForm.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAD4vx8AAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T20:32:35.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainMenuForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\theco\\source\\repos\\simon\\NEA_PROTOTYPE.2.0\\MainMenuForm.cs",
+              "RelativeDocumentMoniker": "MainMenuForm.cs",
+              "ToolTip": "C:\\Users\\theco\\OneDrive\\Pictures\\Simon\\NEA_PROTOTYPE.2.0\\MainMenuForm.cs [Design]*",
+              "RelativeToolTip": "..\\..\\..\\..\\OneDrive\\Pictures\\Simon\\NEA_PROTOTYPE.2.0\\MainMenuForm.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T19:53:46.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainMenuForm.cs",
+              "DocumentMoniker": "C:\\Users\\theco\\source\\repos\\simon\\NEA_PROTOTYPE.2.0\\MainMenuForm.cs",
+              "RelativeDocumentMoniker": "MainMenuForm.cs",
+              "ToolTip": "C:\\Users\\theco\\OneDrive\\Pictures\\Simon\\NEA_PROTOTYPE.2.0\\MainMenuForm.cs*",
+              "RelativeToolTip": "..\\..\\..\\..\\OneDrive\\Pictures\\Simon\\NEA_PROTOTYPE.2.0\\MainMenuForm.cs*",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAEgAAABQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T20:20:33.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LogInForm.cs",
+              "DocumentMoniker": "C:\\Users\\theco\\source\\repos\\simon\\NEA_PROTOTYPE.2.0\\LogInForm.cs",
+              "RelativeDocumentMoniker": "LogInForm.cs",
+              "ToolTip": "C:\\Users\\theco\\source\\repos\\simon\\NEA_PROTOTYPE.2.0\\LogInForm.cs",
+              "RelativeToolTip": "LogInForm.cs",
+              "ViewState": "AQIAABkAAAAAAAAAAAAKwDYAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T19:50:44.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LogInForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\theco\\source\\repos\\simon\\NEA_PROTOTYPE.2.0\\LogInForm.cs",
+              "RelativeDocumentMoniker": "LogInForm.cs",
+              "ToolTip": "C:\\Users\\theco\\OneDrive\\Pictures\\Simon\\NEA_PROTOTYPE.2.0\\LogInForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\OneDrive\\Pictures\\Simon\\NEA_PROTOTYPE.2.0\\LogInForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T20:33:50.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\theco\\source\\repos\\simon\\NEA_PROTOTYPE.2.0\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\theco\\source\\repos\\simon\\NEA_PROTOTYPE.2.0\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T19:35:03.982Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
